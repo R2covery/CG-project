@@ -7,11 +7,11 @@
 ## 内容介绍
 |文件夹|内容|
 |-|-|
-|HW1|3D Transformation|
-|HW2|Rasterization ZBuffering|
-|HW3|Lighting Texturing|
-|HW4|Ray Tracing|
-|Final Project|Blender|
+|[HW1](https://github.com/R2covery/SYSU-CG-Projects/tree/main/HW1)|3D Transformation|
+|[HW2](https://github.com/R2covery/SYSU-CG-Projects/tree/main/HW2)|Rasterization ZBuffering|
+|[HW3](https://github.com/R2covery/SYSU-CG-Projects/tree/main/HW3)|Lighting Texturing|
+|[HW4](https://github.com/R2covery/SYSU-CG-Projects/tree/main/HW4)|Ray Tracing|
+|[Final Project](https://github.com/R2covery/SYSU-CG-Projects/tree/main/final_project)|Blender|
 
 ## 作者
 ### HW1-HW4
