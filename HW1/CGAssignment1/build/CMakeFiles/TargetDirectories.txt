@@ -1,0 +1,3 @@
+D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build/CMakeFiles/CGAssignment1.dir
+D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build/CMakeFiles/ALL_BUILD.dir
+D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build/CMakeFiles/ZERO_CHECK.dir

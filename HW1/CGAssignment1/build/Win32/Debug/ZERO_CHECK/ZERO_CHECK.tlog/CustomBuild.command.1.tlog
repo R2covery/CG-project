@@ -1,0 +1,10 @@
+^D:\大三上\COMPUTER GRAPHIC\ASSIGNMENT1_3D_TRANSFORMATION\22336301+张凯+HW1\CGASSIGNMENT1\BUILD\CMAKEFILES\A4CE1ED1B2DFD23CBC528D9FB8C98EFB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1" "-BD:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build/CGAssignment1.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

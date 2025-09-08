@@ -1,0 +1,10 @@
+^D:\大三上\COMPUTER GRAPHIC\ASSIGNMENT1_3D_TRANSFORMATION\22336301+张凯+HW1\CGASSIGNMENT1\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1" "-BD:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build" --check-stamp-file "D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

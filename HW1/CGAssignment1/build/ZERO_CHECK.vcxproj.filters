@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\build\CMakeFiles\a4ce1ed1b2dfd23cbc528d9fb8c98efb\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{22279DD0-EBA2-36D2-A6E9-FDF8EDA647C1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

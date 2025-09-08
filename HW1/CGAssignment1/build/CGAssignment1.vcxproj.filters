@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRDrawableMesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRFrameBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRWindowsApp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRDrawableMesh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRFrameBuffer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRWindowsApp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5FE6F0D4-A88E-3760-9563-A2C23DF80EA0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E7A78CEB-3346-32EB-B37C-682232479C06}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

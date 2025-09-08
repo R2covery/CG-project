@@ -1,0 +1,24 @@
+﻿  Building Custom Rule D:/大三上/Computer Graphic/Assignment1_3D_Transformation/22336301+张凯+HW1/CGAssignment1/CMakeLists.txt
+  TRDrawableMesh.cpp
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRDrawableMesh.cpp(68,26): warning C4018: “<”: 有符号/无符号不匹配
+  TRFrameBuffer.cpp
+  TRRenderer.cpp
+  TRShaderPipeline.cpp
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(19,45): warning C4244: “=”: 从“float”转换到“T”，可能丢失数据
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(19,45): warning C4244:         with
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(19,45): warning C4244:         [
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(19,45): warning C4244:             T=int
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(19,45): warning C4244:         ]
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(20,45): warning C4244: “=”: 从“float”转换到“T”，可能丢失数据
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(20,45): warning C4244:         with
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(20,45): warning C4244:         [
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(20,45): warning C4244:             T=int
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(20,45): warning C4244:         ]
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(118,39): warning C4018: “<”: 有符号/无符号不匹配
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(118,87): warning C4018: “<”: 有符号/无符号不匹配
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(142,39): warning C4018: “<”: 有符号/无符号不匹配
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\TRShaderPipeline.cpp(142,87): warning C4018: “<”: 有符号/无符号不匹配
+  TRWindowsApp.cpp
+  main.cpp
+D:\大三上\Computer Graphic\Assignment1_3D_Transformation\22336301+张凯+HW1\CGAssignment1\src\main.cpp(135,5987): error C1026: 分析器堆栈溢出，程序太复杂
+  正在生成代码...
